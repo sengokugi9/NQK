@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: kanit;
+}
+.box_topic {
+    background-color: #F2769A;
+    height: 35px;
+    
+}
+.con_topic {
+    max-width: 1640px;
+    margin: auto;
+}
+.topic {
+    display: flex;
+    align-items: center;
+    height: 35px;
+        & #cicle {
+            width: 10px;
+            height: 10px;
+            background-color: #1DDF79;
+            border-radius: 100%;
+        }
+        & p {
+            font-size: 14px;
+            font-weight: 400;
+            color: #ffff;
+            margin: 0 13px;
+        }
+}
+
+/* NAVBAR */
+
+.bignav {
+    width: 100%;
+    height: 95px;
+    background-color: #fff;
+    box-shadow: 3px 3px 3px 3px rgba(90, 90, 90, 0.4);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.con_nav {
+    max-width: 1640px;
+    margin: auto;
+}
+.navbar {
+    
+    display: flex;
+    justify-content: space-between;
+    height: 95px;
+    align-items: center;
+    
+        & .logo_title {
+            cursor: pointer;
+            display: flex;
+                & h1 {
+                    margin-right: 10px;
+                }
+        }
+        & .menu {
+            display: flex;
+                & p {
+                /* background-color: #F2769A; */
+                    padding: 5px 15px;
+                    font-size: 16px;
+                    font-weight: 400;
+                    align-items: center;
+                    color: #1E1E1E;
+                }
+        }
+        & .box_contact {
+            cursor: pointer;
+            margin-left: 1rem;
+            border-radius: 5px;
+            background-color: #F2769A;
+
+
+
+                & p {
+                    color: #fff;
+                }
+        }
+        & .box_contact:hover {
+            transition: background-color 0.7s;
+            background-color: #ec1c57;
+            
+        }
+
+        
+}
+.menu a {
+    text-decoration: none; /* ลบเส้นใต้เดิม */
+    position: relative; /* เพื่อให้ ::after วางอยู่ได้ */
+    padding-bottom: 2px; /* ระยะห่างระหว่างข้อความและเส้นใต้ */
+    margin: 0 10px;
+}
+  
+  /* เอฟเฟกต์เส้นใต้เมื่อโฮเวอร์ */
+.menu a::after {
+    content: ''; /* เนื้อหาว่าง */
+    position: absolute; /* วางตำแหน่งให้แน่นอน */
+    left: 0;
+    bottom: 0;
+    width: 0; /* ความกว้างเริ่มต้นเป็น 0 */
+    height: 3px; /* ความสูงของเส้นใต้ */
+    background-color: #F2769A; /* สีของเส้นใต้ */
+    transition: width 0.3s ease; /* การเปลี่ยนแปลงความกว้างอย่างช้าๆ */
+}
+  
+  /* เพิ่มความกว้างของเส้นใต้เมื่อโฮเวอร์ */
+.menu a:hover::after {
+    width: 100%; /* กว้างเต็มความกว้างของลิงก์ */
+}
+
+/* photo */
+
+.con_photo {
+    max-width: 1640px;
+    margin: auto;
+        & .photo {
+            display: flex;
+            justify-content: space-evenly;
+            margin: 50px 0;
+            filter: drop-shadow(3px 3px 3px rgb(199, 199, 199));
+                & img {
+                    /* transition: all ease 0.2s; */
+                    cursor: pointer;
+                    border: 5px solid #ffff;
+                }
+                & img:hover {
+                    /* transform: translateY(-0.5rem); */
+                    /* transform: scale(1.1); */
+
+                }
+        }
+}
+
+/* title */
+
+.con_title {
+    max-width: 1640px;
+    margin: auto;
+}
+.title {
+    display: flex;
+    flex-direction: column; /* จัดแนวในแนวตั้ง */
+    justify-content: center; /* จัดตำแหน่งในแนวตั้งให้ตรงกลาง */
+    text-align: center;
+    height: 126px;
+    background-color: #ffff;
+    filter: drop-shadow(3px 3px 3px rgb(199,199,199));
+    margin: 70px 0;
+    border-radius: 5px;
+        & h1 {
+            font-size: 26px;
+            font-weight: 500;
+            color: #F2769A;
+            margin-bottom: 3px;
+            display: inline-block;
+        }
+        & p {
+            font-size: 16px;
+            font-weight: 400;
+            color: #1E1E1E;
+            display: inline-block;
+        }
+}
